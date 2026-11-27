@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 //  LISTA DE COMPRAS
 
 let compras = ["arroz", "pollo", "papa"];
@@ -375,8 +374,6 @@ console.log("Proyectos en JSON:", proyectosJSON);
 const proyectosRecuperados = JSON.parse(proyectosJSON);
 
 console.log("Proyectos recuperados:", proyectosRecuperados);
-=======
-// este era del ayer los de lista si asi se podria llamar...
 let compras = ["arroz", "pollo", "papa"];
 
 console.log("Primer producto:", compras[0]);
@@ -503,4 +500,3 @@ const listaServicios = document.querySelector("#servicios-lista");
 for (const servicio of servicios) {
     listaServicios.innerHTML += crearServicio(servicio);
 }
->>>>>>> 45a96bc3f3ac607b1619e333a73f936ae3292cf8

@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 :root {
     --fondo: #100d18;
     --secundario: #211a2e;
@@ -674,7 +672,6 @@ body.oscuro .exito {
 .proyecto:hover {
     transform: scale(1.05);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
-=======
 
 :root {
     --fondo: #100d18;
@@ -1252,5 +1249,4 @@ body.oscuro .tarjeta { background-color: #1E293B; }
     padding: 20px;
     text-align: center;
     clear: both;
->>>>>>> 45a96bc3f3ac607b1619e333a73f936ae3292cf8
 }
