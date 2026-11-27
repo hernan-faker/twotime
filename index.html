@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce a Azure, personaje del universo de Forsaken.">
+    <title>Azure | Forsaken</title>
+
+    <link rel="icon" type="image/png" href="Iknowyoullneverforgiveme.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="icon" type="image/png" href="img/Iknowyoullneverforgiveme.png">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">FORSAKEN</div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#informacion">Información</a>
+            <a href="#apariencia">Apariencia</a>
+            <a href="#historia">Historia</a>
+            <a href="#curiosidades">Curiosidades</a>
+            <a href="#Otros">Otros</a>
+        </nav>
+
+        <button class="boton-tema"
+            id="boton-tema">Modo oscuro</button>
+
+
+    </header>
+    
+    <main>
+
+        <div class="portada" id="inicio">
+
+    <div class="portada-texto">
+        <span class="etiqueta">PERSONAJE DE FORSAKEN</span>
+        <p class="saludo" id="saludo">Hola</p>
+        <h1>AZURE<span></span></h1>
+
+        <p>
+            Una historia marcada por la naturaleza,
+            los recuerdos y una relación que terminó
+            convirtiéndose en resentimiento.
+        </p>
+
+        <div class="botones-azure">
+            <a href="#informacion" class="boton-azure">Conoce a Azure</a>
+
+            <button id="leerMas" class="boton-azure" onclick="mostrarTexto()">
+                Leer más
+            </button>
+        </div>
+
+        <div id="textoExtra" class="texto-extra">
+            <p>
+                Azure uno de los personajes mas queridos por la comunidad
+                debido asu aspecto y historia pero tambien odiado debido asu
+                jugabilidad.
+
+            </p>
+        </div>
+
+        <select class="boton explorador" id="explorador">
+            <option value="">Explorar Azure</option>
+            <option value="#informacion">Información general</option>
+            <option value="#apariencia">Apariencia</option>
+            <option value="#historia">Historia</option>
+            <option value="#curiosidades">Curiosidades</option>
+            <option value="#Otros">Otros</option>
+        </select>
+    </div>
+
+    <div class="imagen-portada">
+        <img src="img/AzureRender.png" alt="Imagen de Azure de Forsaken">
+    </div>
+
+</div>
+
+        <section class="informacion" id="informacion">
+
+            <h2 class="titulo-seccion">Información general</h2>
+
+            <p class="descripcion">
+                Azure, también conocido como Azurewrath, es un
+                personaje del universo de Forsaken, un juego de
+                Roblox. Su historia está relacionada con Two Time
+                y el culto ficticio conocido como Spawn Cult.
+            </p>
+
+            <div class="datos">
+
+                <div class="dato">
+                    <h3>Nombre</h3>
+                    <p>Azurewrath</p>
+                </div>
+
+                <div class="dato">
+                    <h3>Apodo</h3>
+                    <p>Azure</p>
+                </div>
+
+                <div class="dato">
+                    <h3>Pronombres</h3>
+                    <p>Él / Ellos (He / They)</p>
+                </div>
+
+                <div class="dato">
+                    <h3>Universo</h3>
+                    <p>Forsaken</p>
+                </div>
+
+                <div class="dato">
+                    <h3>Ocupación anterior</h3>
+                    <p>Botánico del Spawn Cult</p>
+                </div>
+
+                <div class="dato">
+                    <h3>Personaje relacionado</h3>
+                    <p>Two Time</p>
+                </div>
+
+            </div>
+        </section>
+
+                <section id="apariencia">
+
+            <h2 class="titulo-seccion">Apariencia</h2>
+
+            <p class="descripcion">
+                Azure presenta una apariencia oscura y misteriosa,
+                destacando principalmente sus elementos de color
+                negro y violeta.
+            </p>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <h3>Cabello y rostro</h3>
+                    <p>
+                        Tiene cabello negro puntiagudo y un ojo
+                        visible que brilla con un tono índigo.
+                        Su rostro está parcialmente cubierto.
+                    </p>
+                </article>
+
+            </div>
+
+            </section>
+
+        <div style="text-align: center;">
+            <img src="img/AzureFront.png" alt="Descripción de la imagen">
+        </div>
+
+        <section class="informacion" id="historia">
+
+            <h2 class="titulo-seccion">Historia</h2>
+
+            <p class="descripcion">
+                Antes de los acontecimientos de Forsaken, Azure
+                pertenecía al Spawn Cult, una organización ficticia
+                que creía en obtener una segunda vida mediante
+                sacrificios.
+            </p>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <h3>Su vida anterior</h3>
+                    <p>
+                        Azure tenía interés por las plantas y
+                        la botánica. Se encargaba de estudiar
+                        hierbas y ayudar a otros miembros del
+                        culto cuando enfermaban.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Encuentro con Two Time</h3>
+                    <p>
+                        Conoció a Two Time mientras esta persona
+                        recogía madera para el culto. Con el tiempo,
+                        ambos desarrollaron una relación muy cercana.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Su transformación</h3>
+                    <p>
+                        La devoción de Two Time por el culto terminó
+                        provocando la muerte de Azure. Después,
+                        The Spectre alteró sus emociones y lo
+                        convirtió en un personaje dominado por
+                        el resentimiento.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="relacion">
+
+            <h2 class="titulo-seccion">Azure y Two Time</h2>
+
+            <div class="relacion-contenido">
+
+                <h3>Una relación complicada</h3>
+
+                <p>
+                    Azure y Two Time fueron pareja antes de los
+                    acontecimientos de Forsaken. Su relación
+                    comenzó como una amistad y posteriormente
+                    se convirtió en un vínculo romántico.
+                </p>
+
+                <p>
+                    Sin embargo, las creencias del Spawn Cult
+                    terminaron afectando profundamente a Two Time.
+                    Esto provocó que traicionara a Azure durante
+                    un ritual relacionado con la promesa de una
+                    segunda vida.
+                </p>
+
+                <p>
+                    Después de su muerte, The Spectre manipuló
+                    los sentimientos de Azure, convirtiendo sus
+                    recuerdos y emociones en resentimiento hacia
+                    quien alguna vez fue su pareja.
+                </p>
+
+                <div style="text-align: center;">
+                    <img src="img/Iknowyoullneverforgiveme.png" alt="Descripción de la imagen">
+                </div>
+
+            </div>
+        </section>
+
+        <section id="curiosidades">
+
+            <h2 class="titulo-seccion">Curiosidades</h2>
+
+            <ul class="curiosidades">
+
+                <li>
+                    Salio en la misma Actualización de C00LK1DD cuando recibio su rework a su milestone 4.
+                </li>
+
+                <li class="media-item">
+                    <div style="text-align: center;">
+                        <img src="img/Azure&Milestone4c00lkiddBanner.png" alt="Descripción" width="800">
+                    </div>
+                </li>
+
+                <li>
+                    La mayoria de sus habilidadesse relacionan con las plantas.
+                </li>
+
+                <li class="media-item">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <img src="img/Azure_SeekerBulb.gif" alt="Izquierda" style="width: 25%;">
+                        <img src="img/Azure_VineFlower.gif" alt="Derecha" style="width: 20%;">
+                        <img src="img/AzureGolem_Idle.gif" alt="center" style="width: 20%;">
+                    </div>
+                </li>
+
+                <li>
+                    Su flor favorita es la nightshade.
+                </li>
+
+                <li>
+                    El apodo Two Time fue dado por Azure.
+                </li>
+
+                <li>
+                    Sus milestone se parecen a estilo de las de 1x1x1x1 por el color morado y verde brillante.
+                </li>
+
+                <li class="media-item">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <img src="img/AzureMilestone4_Front.png" alt="Izquierda" style="width: 35%;">
+                        <img src="img/1x1milestone4Idle.gif" alt="Derecha" style="width: 30%;">
+                    </div>
+                </li>
+
+                <li>
+                    originalmente no iba a tener tentaculos ni sombrero.
+                </li>
+
+            </ul>
+        </section>
+
+        <section id="Otros">
+
+            <h2 class="titulo-seccion">Otros</h2>
+
+            <ul class="Otros">
+
+                <li>
+                    Chase Theme default:
+                </li>
+
+                <li class="media-item">
+                    <div style="text-align: center;">
+                        <audio src="img/Requeim_Without_Tears_Chase.mp3" controls></audio>
+                    </div>
+                </li>
+
+                <li>
+                    Tiene diferentes skin por ejemplo first born con Chase Theme personalisado.
+                </li>
+
+                <li class="media-item">
+                    <div style="text-align: center;">
+                        <audio src="img/FirstBornAzureLayer4.mp3" controls></audio>
+                    </div>
+                </li>
+
+                <li>
+                    LMS(Last man standing) con two time llamado
+                    "And The Seraphim Wept"
+                </li>
+
+                <li class="media-item">
+                    <div style="text-align: center;">
+                        <audio src="img/And_The_Seraphim_Wept.mp3" controls></audio>
+                    </div>
+                </li>
+
+                <li class="media-item">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <img src="img/AzureLMS.png" alt="Izquierda" style="width: 45%;">
+                        <img src="img/TwoTimeLMS.png" alt="Derecha" style="width: 45%;">
+                    </div>
+                </li>
+
+            </ul>
+
+        </section>
+        <section id="contacto">
+    <h2 class="titulo-seccion">Contacto</h2>
+
+        <form class="formulario" id="formulario" novalidate>
+
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <p class="error" id="error-nombre"></p>
+
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" name="correo" required>
+            <p class="error" id="error-correo"></p>
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" maxlength="300"></textarea>
+
+            <p class="contador" id="contador">0 / 300</p>
+            <p class="error" id="error-mensaje"></p>
+
+            <button type="submit" class="boton">Enviar</button>
+
+            <p class="exito" id="mensaje-exito"></p>
+
+        </form>
+
+    </section>
+        <section id="proyectos">
+
+            <h2 class="titulo-seccion">Mis proyectos</h2>
+
+                <p class="total" id="total-proyectos"></p>
+
+                <div class="galeria" id="galeria"></div>
+
+        </section>
+    </main>
+    
+    <section id="servicios">
+
+            <h2 class="titulo-seccion">Servicios</h2>
+
+            <div class="fila" id="servicios-lista"></div>
+
+        </section>
+
+    <footer>
+
+        <p>
+            Página dedicada a
+            <strong>Azure de Forsaken</strong>.
+        </p>
+
+        <p>
+            Personaje perteneciente a sus respectivos creadores (los devs de forsaken).
+        </p>
+
+    </footer>
+
+    <a href="#" class="volver-arriba" aria-label="Volver arriba">↑</a>
+
+    <script src="js/app.js" defer></script>
+
+</body>
+</html>
