@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -8,14 +7,13 @@
     <meta name="description" content="Conoce a Azure, personaje del universo de Forsaken.">
     <title>Azure | Forsaken</title>
 
-    <link rel="icon" type="image/png" href="Iknowyoullneverforgiveme.png">
+    <link rel="icon" type="image/png" href="img/Iknowyoullneverforgiveme.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/estilo.css">
-    <link rel="icon" type="image/png" href="img/Iknowyoullneverforgiveme.png">
 
+    <link rel="stylesheet" href="css/estilo.css">
 </head>
 
 <body>
@@ -30,64 +28,65 @@
             <a href="#historia">Historia</a>
             <a href="#curiosidades">Curiosidades</a>
             <a href="#Otros">Otros</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#galeria-seccion">Galería</a>
+            <a href="#contacto">Contacto</a>
         </nav>
 
-        <button class="boton-tema"
-            id="boton-tema">Modo oscuro</button>
-
-
+        <button class="boton-tema" id="boton-tema" type="button">
+            Modo oscuro
+        </button>
     </header>
-    
+
     <main>
 
         <div class="portada" id="inicio">
 
-    <div class="portada-texto">
-        <span class="etiqueta">PERSONAJE DE FORSAKEN</span>
-        <p class="saludo" id="saludo">Hola</p>
-        <h1>AZURE<span></span></h1>
+            <div class="portada-texto">
+                <span class="etiqueta">PERSONAJE DE FORSAKEN</span>
+                <p class="saludo" id="saludo">Hola</p>
 
-        <p>
-            Una historia marcada por la naturaleza,
-            los recuerdos y una relación que terminó
-            convirtiéndose en resentimiento.
-        </p>
+                <h1>AZURE</h1>
 
-        <div class="botones-azure">
-            <a href="#informacion" class="boton-azure">Conoce a Azure</a>
+                <p>
+                    Una historia marcada por la naturaleza,
+                    los recuerdos y una relación que terminó
+                    convirtiéndose en resentimiento.
+                </p>
 
-            <button id="leerMas" class="boton-azure" onclick="mostrarTexto()">
-                Leer más
-            </button>
+                <div class="botones-azure">
+                    <a href="#informacion" class="boton-azure">Conoce a Azure</a>
+
+                    <button id="leerMas" class="boton-azure" type="button" onclick="mostrarTexto()">
+                        Leer más
+                    </button>
+                </div>
+
+                <div id="textoExtra" class="texto-extra">
+                    <p>
+                        Azure es uno de los personajes más queridos por la comunidad
+                        debido a su aspecto e historia, pero también es criticado
+                        por su jugabilidad.
+                    </p>
+                </div>
+
+                <select class="boton explorador" id="explorador">
+                    <option value="">Explorar Azure</option>
+                    <option value="#informacion">Información general</option>
+                    <option value="#apariencia">Apariencia</option>
+                    <option value="#historia">Historia</option>
+                    <option value="#curiosidades">Curiosidades</option>
+                    <option value="#Otros">Otros</option>
+                </select>
+            </div>
+
+            <div class="imagen-portada">
+                <img src="img/AzureRender.png" alt="Imagen de Azure de Forsaken">
+            </div>
+
         </div>
-
-        <div id="textoExtra" class="texto-extra">
-            <p>
-                Azure uno de los personajes mas queridos por la comunidad
-                debido asu aspecto y historia pero tambien odiado debido asu
-                jugabilidad.
-
-            </p>
-        </div>
-
-        <select class="boton explorador" id="explorador">
-            <option value="">Explorar Azure</option>
-            <option value="#informacion">Información general</option>
-            <option value="#apariencia">Apariencia</option>
-            <option value="#historia">Historia</option>
-            <option value="#curiosidades">Curiosidades</option>
-            <option value="#Otros">Otros</option>
-        </select>
-    </div>
-
-    <div class="imagen-portada">
-        <img src="img/AzureRender.png" alt="Imagen de Azure de Forsaken">
-    </div>
-
-</div>
 
         <section class="informacion" id="informacion">
-
             <h2 class="titulo-seccion">Información general</h2>
 
             <p class="descripcion">
@@ -98,7 +97,6 @@
             </p>
 
             <div class="datos">
-
                 <div class="dato">
                     <h3>Nombre</h3>
                     <p>Azurewrath</p>
@@ -128,12 +126,10 @@
                     <h3>Personaje relacionado</h3>
                     <p>Two Time</p>
                 </div>
-
             </div>
         </section>
 
-                <section id="apariencia">
-
+        <section id="apariencia">
             <h2 class="titulo-seccion">Apariencia</h2>
 
             <p class="descripcion">
@@ -143,7 +139,6 @@
             </p>
 
             <div class="tarjetas">
-
                 <article class="tarjeta">
                     <h3>Cabello y rostro</h3>
                     <p>
@@ -152,17 +147,14 @@
                         Su rostro está parcialmente cubierto.
                     </p>
                 </article>
-
             </div>
 
-            </section>
-
-        <div style="text-align: center;">
-            <img src="img/AzureFront.png" alt="Descripción de la imagen">
-        </div>
+            <div class="imagen-centrada">
+                <img src="img/AzureFront.png" alt="Vista frontal de Azure">
+            </div>
+        </section>
 
         <section class="informacion" id="historia">
-
             <h2 class="titulo-seccion">Historia</h2>
 
             <p class="descripcion">
@@ -173,7 +165,6 @@
             </p>
 
             <div class="tarjetas">
-
                 <article class="tarjeta">
                     <h3>Su vida anterior</h3>
                     <p>
@@ -203,16 +194,13 @@
                         el resentimiento.
                     </p>
                 </article>
-
             </div>
         </section>
 
         <section class="relacion">
-
             <h2 class="titulo-seccion">Azure y Two Time</h2>
 
             <div class="relacion-contenido">
-
                 <h3>Una relación complicada</h3>
 
                 <p>
@@ -237,38 +225,35 @@
                     quien alguna vez fue su pareja.
                 </p>
 
-                <div style="text-align: center;">
-                    <img src="img/Iknowyoullneverforgiveme.png" alt="Descripción de la imagen">
+                <div class="imagen-centrada">
+                    <img src="img/Iknowyoullneverforgiveme.png" alt="Imagen relacionada con Azure y Two Time">
                 </div>
-
             </div>
         </section>
 
         <section id="curiosidades">
-
             <h2 class="titulo-seccion">Curiosidades</h2>
 
             <ul class="curiosidades">
-
                 <li>
-                    Salio en la misma Actualización de C00LK1DD cuando recibio su rework a su milestone 4.
+                    Salió en la misma actualización de C00LK1DD cuando recibió su rework a su milestone 4.
                 </li>
 
                 <li class="media-item">
-                    <div style="text-align: center;">
-                        <img src="img/Azure&Milestone4c00lkiddBanner.png" alt="Descripción" width="800">
+                    <div class="imagenes-fila">
+                        <img src="img/Azure&Milestone4c00lkiddBanner.png" alt="Azure y C00LK1DD">
                     </div>
                 </li>
 
                 <li>
-                    La mayoria de sus habilidadesse relacionan con las plantas.
+                    La mayoría de sus habilidades se relacionan con las plantas.
                 </li>
 
                 <li class="media-item">
-                    <div style="display: flex; justify-content: space-between; align-items: center;">
-                        <img src="img/Azure_SeekerBulb.gif" alt="Izquierda" style="width: 25%;">
-                        <img src="img/Azure_VineFlower.gif" alt="Derecha" style="width: 20%;">
-                        <img src="img/AzureGolem_Idle.gif" alt="center" style="width: 20%;">
+                    <div class="imagenes-fila">
+                        <img src="img/Azure_SeekerBulb.gif" alt="Habilidad Seeker Bulb">
+                        <img src="img/Azure_VineFlower.gif" alt="Habilidad Vine Flower">
+                        <img src="img/AzureGolem_Idle.gif" alt="Azure Golem">
                     </div>
                 </li>
 
@@ -281,95 +266,117 @@
                 </li>
 
                 <li>
-                    Sus milestone se parecen a estilo de las de 1x1x1x1 por el color morado y verde brillante.
+                    Sus milestones se parecen al estilo de los de 1x1x1x1 por el color morado y verde brillante.
                 </li>
 
                 <li class="media-item">
-                    <div style="display: flex; justify-content: space-between; align-items: center;">
-                        <img src="img/AzureMilestone4_Front.png" alt="Izquierda" style="width: 35%;">
-                        <img src="img/1x1milestone4Idle.gif" alt="Derecha" style="width: 30%;">
+                    <div class="imagenes-fila">
+                        <img src="img/AzureMilestone4_Front.png" alt="Azure Milestone 4">
+                        <img src="img/1x1milestone4Idle.gif" alt="1x1x1x1 Milestone 4">
                     </div>
                 </li>
 
                 <li>
-                    originalmente no iba a tener tentaculos ni sombrero.
+                    Originalmente no iba a tener tentáculos ni sombrero.
                 </li>
-
             </ul>
         </section>
 
         <section id="Otros">
-
             <h2 class="titulo-seccion">Otros</h2>
 
             <ul class="Otros">
-
-                <li>
-                    Chase Theme default:
-                </li>
+                <li>Chase Theme default:</li>
 
                 <li class="media-item">
-                    <div style="text-align: center;">
-                        <audio src="img/Requeim_Without_Tears_Chase.mp3" controls></audio>
-                    </div>
+                    <audio src="img/Requeim_Without_Tears_Chase.mp3" controls></audio>
                 </li>
 
                 <li>
-                    Tiene diferentes skin por ejemplo first born con Chase Theme personalisado.
+                    Tiene diferentes skins, por ejemplo First Born con Chase Theme personalizado.
                 </li>
 
                 <li class="media-item">
-                    <div style="text-align: center;">
-                        <audio src="img/FirstBornAzureLayer4.mp3" controls></audio>
-                    </div>
+                    <audio src="img/FirstBornAzureLayer4.mp3" controls></audio>
                 </li>
 
                 <li>
-                    LMS(Last man standing) con two time llamado
-                    "And The Seraphim Wept"
+                    LMS (Last Man Standing) con Two Time llamado "And The Seraphim Wept".
                 </li>
 
                 <li class="media-item">
-                    <div style="text-align: center;">
-                        <audio src="img/And_The_Seraphim_Wept.mp3" controls></audio>
-                    </div>
+                    <audio src="img/And_The_Seraphim_Wept.mp3" controls></audio>
                 </li>
 
                 <li class="media-item">
-                    <div style="display: flex; justify-content: space-between; align-items: center;">
-                        <img src="img/AzureLMS.png" alt="Izquierda" style="width: 45%;">
-                        <img src="img/TwoTimeLMS.png" alt="Derecha" style="width: 45%;">
+                    <div class="imagenes-fila">
+                        <img src="img/AzureLMS.png" alt="Imagen izquierda">
+                        <img src="img/TwoTimeLMS.png" alt="Imagen derecha">
                     </div>
                 </li>
-
             </ul>
-
         </section>
 
     </main>
-    
+
     <section id="servicios">
+        <h2 class="titulo-seccion">Servicios</h2>
+        <div class="fila" id="servicios-lista"></div>
+    </section>
 
-            <h2 class="titulo-seccion">Servicios</h2>
+    <section id="galeria-seccion">
+        <h2 class="titulo-seccion">Galería de proyectos</h2>
 
-            <div class="fila" id="servicios-lista"></div>
+        <p class="descripcion">
+            Conoce algunos personajes del universo de Forsaken.
+        </p>
 
-        </section>
+        <p id="total-proyectos"></p>
+
+        <div class="galeria" id="galeria"></div>
+    </section>
+
+    <section id="contacto" class="informacion">
+        <h2 class="titulo-seccion">Formulario de contacto</h2>
+
+        <p class="descripcion">
+            Déjanos un mensaje o comentario.
+        </p>
+
+        <form id="formulario">
+            <div class="campo-formulario">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Escribe tu nombre">
+                <small id="error-nombre" class="error"></small>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" placeholder="Escribe tu correo">
+                <small id="error-correo" class="error"></small>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" maxlength="300" placeholder="Escribe tu mensaje"></textarea>
+                <small id="contador">0 / 300</small>
+                <small id="error-mensaje" class="error"></small>
+            </div>
+
+            <button type="submit" class="boton-azure">
+                Enviar mensaje
+            </button>
+
+            <p id="mensaje-exito"></p>
+        </form>
+    </section>
 
     <footer>
-
-        <p>
-            Página dedicada a
-            <strong>Azure de Forsaken</strong>.
-        </p>
-
-        <p>
-            Personaje perteneciente a sus respectivos creadores (los devs de forsaken).
-        </p>
-
+        <p>Página dedicada a <strong>Azure de Forsaken</strong>.</p>
+        <p>Personaje perteneciente a sus respectivos creadores (los devs de Forsaken).</p>
     </footer>
 
-    <a href="#" class="volver-arriba" aria-label="Volver arriba">↑</a>
+    <a href="#inicio" class="volver-arriba" aria-label="Volver arriba">↑</a>
 
     <script src="js/app.js" defer></script>
 
